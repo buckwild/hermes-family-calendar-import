@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "family-calendar-import"
+version = "0.1.0"
+description = "Convert wall calendar photos into Google Calendar events"
+authors = ["Calvin 🤖 <calvin@example.com>"]
+readme = "README.md"
+packages = [{include = "family_calendar_import", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+boto3 = "^1.34.0"
+google-api-python-client = "^2.125.0"
+google-auth = "^2.34.0"
+google-auth-httplib2 = "^0.2.0"
+python-dotenv = "^1.0.1"
+requests = "^2.32.0"
+pillow = "^11.0.0"
+pillow-heif = "^0.18.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.3"
+ruff = "^0.4"
+pytest = "^8.1"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"

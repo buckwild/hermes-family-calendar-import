@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+*.json
+!pyproject.json
+
+# Runtime
+.venv/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Personal data
+*.HEIC
+*.heic
+*.HEIF
+*.heif
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.tiff
+*.tif
+textract-debug.json
